@@ -1,0 +1,6 @@
+{
+  "name": "PhenoPicky",
+  "description": "Global human phenotype analyzer, admixture visualizer, and multi-style character drawing studio.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
